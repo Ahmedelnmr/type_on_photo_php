@@ -13,7 +13,3 @@ php -S localhost:8000
 ```
 
 Then open `http://localhost:8000/in.php`.
-
-## Author
-
-Ahmed Elnmr, https://github.com/Ahmedelnmr
